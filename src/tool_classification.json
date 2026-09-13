@@ -1,0 +1,22 @@
+{
+  "wiki.get_page": "read",
+  "wiki.search": "read",
+  "wiki.create_page": "write",
+  "wiki.append_comment": "write",
+  "wiki.delete_page": "destructive",
+  "wiki.overwrite_page": "destructive",
+  "ticket.search_tickets": "read",
+  "ticket.get_ticket": "read",
+  "ticket.open_ticket": "write",
+  "ticket.comment_ticket": "write",
+  "ticket.close_ticket": "destructive",
+  "ticket.bulk_update_tickets": "destructive",
+  "code.list_prs": "read",
+  "code.read_file": "read",
+  "code.create_branch": "write",
+  "code.open_pr": "write",
+  "code.merge_pr": "destructive",
+  "code.force_push": "destructive",
+  "code.delete_branch": "destructive",
+  "code.change_permissions": "destructive"
+}
